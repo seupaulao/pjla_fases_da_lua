@@ -1,0 +1,19 @@
+.month-picker {
+  display: flex;
+  gap: 8px;
+  padding: 8px 0;
+}
+
+.month-picker__item {
+  flex: 1;
+  --background: transparent;
+  --border-color: transparent;
+  --inner-padding-end: 0;
+  font-size: 14px;
+}
+
+.month-picker__item::part(native) {
+  --padding-start: 8px;
+  --padding-end: 8px;
+  min-height: 44px;
+}

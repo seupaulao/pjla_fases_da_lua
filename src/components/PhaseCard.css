@@ -1,0 +1,54 @@
+.phase-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 8px;
+  border-radius: 12px;
+  background: var(--ion-card-background, #ffffff);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+  gap: 4px;
+}
+
+.phase-card:active {
+  transform: scale(0.96);
+}
+
+.phase-card--today {
+  background: linear-gradient(135deg, #e8f4f8, #fce4ec);
+  box-shadow: 0 2px 8px rgba(168, 216, 234, 0.3);
+}
+
+.phase-card--compact {
+  padding: 8px 4px;
+  border-radius: 8px;
+}
+
+.phase-card__day {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ion-color-primary-shade, #6b9eab);
+  margin-bottom: 2px;
+}
+
+.phase-card__name {
+  font-size: 10px;
+  font-weight: 500;
+  color: #666;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.phase-card__illum {
+  font-size: 9px;
+  color: #999;
+  margin-top: 2px;
+}
+
+.phase-card--compact .phase-card__name {
+  font-size: 9px;
+}
+
+.phase-card--compact .phase-card__day {
+  font-size: 11px;
+}

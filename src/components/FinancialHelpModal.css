@@ -1,0 +1,48 @@
+.financial-help-modal {
+  --height: auto;
+  --width: 85%;
+  --border-radius: 16px;
+}
+
+.financial-help-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 24px;
+  gap: 24px;
+}
+
+.financial-help-message {
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.financial-help-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.btn-watch {
+  --background: #3880ff;
+  --color: #ffffff;
+  --font-weight: 700;
+  font-weight: 700;
+  width: 100%;
+  min-height: 48px;
+  font-size: 16px;
+}
+
+.btn-close {
+  --background: #eb445a;
+  --color: #ffffff;
+  --font-weight: 700;
+  font-weight: 700;
+  width: 100%;
+  min-height: 48px;
+  font-size: 16px;
+}

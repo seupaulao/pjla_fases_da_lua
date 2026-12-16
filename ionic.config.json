@@ -1,0 +1,7 @@
+{
+  "name": "Fases da Lua",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
